@@ -12,7 +12,10 @@ Cube 是一个使用 PHP 开发的应用，追求 _简、快、易_ 的目标。
 ***
 
 ## 开始吧？
-1.如何使用 Cube
-2.Cube 的架构
-3.小工具开发入门
-4.内置方法接口
+* [1.如何使用 Cube](https://github.com/wuhan005/Cube/wiki/1.%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-Cube)
+
+* [2.Cube 的架构](https://github.com/wuhan005/Cube/wiki/2.Cube-%E7%9A%84%E6%9E%B6%E6%9E%84)
+
+* [3.小工具开发入门](https://github.com/wuhan005/Cube/wiki/3.%E5%B0%8F%E5%B7%A5%E5%85%B7%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8)
+
+* 4.内置方法接口
